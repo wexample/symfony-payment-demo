@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-payment-demo",
-  "version": "2.1.53",
+  "version": "3.0.0",
   "type": "library",
   "license": "MIT",
   "description": "A demo of symfony-payment-ds: an item bought, a provider pretended, every case of a payment played",
@@ -22,14 +22,14 @@
   ],
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-helpers": ">=20.1.0",
-    "wexample/symfony-loader": ">=39.0.0",
-    "wexample/symfony-design-system": ">=63.0.0",
-    "wexample/symfony-payment": ">=8.0.0",
-    "wexample/symfony-payment-ds": ">=4.0.0",
+    "wexample/symfony-helpers": ">=21.0.0",
+    "wexample/symfony-loader": ">=40.0.0",
+    "wexample/symfony-design-system": ">=64.0.0",
+    "wexample/symfony-payment": ">=9.0.0",
+    "wexample/symfony-payment-ds": ">=5.0.0",
     "wexample/symfony-remote-payment": ">=4.0.0",
-    "wexample/symfony-user": ">=29.0.0",
-    "wexample/symfony-user-demo": ">=8.0.3"
+    "wexample/symfony-user": ">=30.0.0",
+    "wexample/symfony-user-demo": ">=9.0.0"
   },
   "require-dev": {
     "phpunit/phpunit": "^13"
