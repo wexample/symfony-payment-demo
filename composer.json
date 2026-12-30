@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-payment-demo",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "type": "library",
   "license": "MIT",
   "description": "A demo of symfony-payment-ds: an item bought, a provider pretended, every case of a payment played",
@@ -28,7 +28,7 @@
     "wexample/symfony-payment": ">=9.0.0",
     "wexample/symfony-payment-ds": ">=5.0.0",
     "wexample/symfony-remote-payment": ">=4.0.0",
-    "wexample/symfony-user": ">=30.0.0",
+    "wexample/symfony-user": ">=31.0.0",
     "wexample/symfony-user-demo": ">=9.0.0"
   },
   "require-dev": {
